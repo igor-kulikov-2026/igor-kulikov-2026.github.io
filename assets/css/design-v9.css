@@ -1,0 +1,46 @@
+/* V9 — Profile Photo Redesign */
+
+.avatar.profile-photo {
+    display: block;
+    width: 202px;
+    height: 202px;
+    max-width: 100%;
+    border-radius: 24px;
+    object-fit: cover;
+    object-position: center top;
+    filter: none;
+    margin: 0 auto 24px;
+}
+
+.header-photo {
+    filter: none;
+}
+
+@media (max-width: 768px) {
+    .avatar.profile-photo {
+        width: 168px;
+        height: 168px;
+        border-radius: 20px;
+    }
+}
+
+/* V9 — Warm Retro Background */
+
+body {
+    background: linear-gradient(
+        90deg,
+        #f1eae2 0%,
+        #e6ddd7 50%,
+        #d5cbd5 100%
+    );
+}
+
+.hero-panel {
+    background: linear-gradient(
+        150deg,
+        #faf5ef 0%,
+        #f5eff3 100%
+    );
+    border-color: #e2d8dc;
+    box-shadow: 0 12px 35px rgba(76, 54, 65, .08);
+}
