@@ -73,3 +73,17 @@ Production branch: `main`.
 - Both language versions share CSS, JavaScript and image assets.
 - Keep contact details and resume up to date.
 - Verify both language versions before publishing changes.
+
+## Portfolio V11 — Professional Experience & CV Enhancement
+
+- English and Hebrew portfolio content expanded with verified technical experience:
+  Kafka and event-driven workflows, Kubernetes modernization, PostgreSQL high availability,
+  CI/CD, enterprise integration, and high-level design.
+- Clarifies leadership of significant feature and modernization workstreams and
+  management of a six-person team (4 developers and 2 QA engineers).
+- English proficiency: Full professional proficiency.
+- Updated English and Hebrew PDF CVs and editable DOCX sources under
+  `assets/documents/source/`.
+- The legacy PDF URL `assets/documents/CV_Igor_Kulikov.pdf` remains an exact
+  copy of the English CV.
+- V9 visual design, language navigation and V10 CV download URLs are unchanged.
